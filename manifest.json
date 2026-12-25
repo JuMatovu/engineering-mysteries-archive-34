@@ -1,0 +1,1101 @@
+{
+  "volume": {
+    "number": 34,
+    "repo": "engineering-mysteries-archive-34",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-34.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-Archive-34.zip",
+    "zip_sha256": "89070eddaecd16462d77db82c42ab0c811a53d60d3973ce350870c7788c053f9",
+    "zip_bytes": 396294209,
+    "source_bytes": 396213350,
+    "release_bytes": 785131900,
+    "files": 83,
+    "episodes": [
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311
+    ]
+  },
+  "episodes": [
+    {
+      "number": 296,
+      "title": "Why Is a Catalytic Converter Full of Honeycomb?",
+      "description": "Authentic cutaway and ceramic/metal catalyst photos with conceptual reaction diagrams explain surface area and exhaust treatment. No bypass instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28033520,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-296-Captions.srt",
+          "role": "captions",
+          "size": 2896,
+          "sha256": "e49c3476f79b40a70a8ed94284defc59425b27552896718874071d9466905ec3",
+          "episode": 296,
+          "zip_path": "296/Engineering-Mysteries-296-Captions.srt",
+          "url": "media/296/Engineering-Mysteries-296-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-296-Credits.txt",
+          "role": "credits",
+          "size": 1332,
+          "sha256": "7b0eebfc8b82ce727d9c89a23f171bc00b165f13ad56263229d8a7002b15ff77",
+          "episode": 296,
+          "zip_path": "296/Engineering-Mysteries-296-Credits.txt",
+          "url": "media/296/Engineering-Mysteries-296-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-296-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 525576,
+          "sha256": "46a5f95e12da9d61b1ea6c39be28466998c3602f73fa2c966d0ab0d796dde878",
+          "episode": 296,
+          "zip_path": "296/Engineering-Mysteries-296-Thumbnail.jpg",
+          "url": "media/296/Engineering-Mysteries-296-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-296-Why-Catalytic-Converters-Have-Honeycombs.mp4",
+          "role": "video",
+          "size": 27502087,
+          "sha256": "180cc6a22092983df1cab091a23a5854d963c170630b6aaaf06bbb5c83234371",
+          "episode": 296,
+          "zip_path": "296/Engineering-Mysteries-296-Why-Catalytic-Converters-Have-Honeycombs.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-296-Why-Catalytic-Converters-Have-Honeycombs.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-296-YouTube.txt",
+          "role": "youtube",
+          "size": 1629,
+          "sha256": "99dab027947eff2b48f5452f1f2bfe5ca1918bd526f17e99ec5c0f79d4a4022a",
+          "episode": 296,
+          "zip_path": "296/Engineering-Mysteries-296-YouTube.txt",
+          "url": "media/296/Engineering-Mysteries-296-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-296-Why-Catalytic-Converters-Have-Honeycombs.mp4",
+      "sha256": "180cc6a22092983df1cab091a23a5854d963c170630b6aaaf06bbb5c83234371",
+      "bytes": 27502087,
+      "thumbnail": "media/296/Engineering-Mysteries-296-Thumbnail.jpg"
+    },
+    {
+      "number": 297,
+      "title": "How Does Maize Become White Cornstarch?",
+      "description": "Actual corn harvest footage, real maize tissue and extracted starch microscope views, authentic industrial corn wet mill exterior, original labelled diagrams of kernel anatomy and separation stages. Cornstarch differs from cornmeal.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23794095,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-297-Captions.srt",
+          "role": "captions",
+          "size": 2707,
+          "sha256": "6611e225fadcb32ed49cc1e4bff04660939d14926a818b62f20a3deda399ee80",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-Captions.srt",
+          "url": "media/297/Engineering-Mysteries-297-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-297-Credits.txt",
+          "role": "credits",
+          "size": 2225,
+          "sha256": "4ec54141afdb9953bb3dac4e67f2c13e018a0decb3e1957fbfb500aa7eb491f3",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-Credits.txt",
+          "url": "media/297/Engineering-Mysteries-297-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-297-How-Maize-Becomes-White-Cornstarch.mp4",
+          "role": "video",
+          "size": 23188183,
+          "sha256": "db22567105617f875ade5b7b9f8be9f5888948ea41530d955b5a87a684ddce6d",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-How-Maize-Becomes-White-Cornstarch.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-297-How-Maize-Becomes-White-Cornstarch.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-297-Narration.txt",
+          "role": "narration",
+          "size": 1820,
+          "sha256": "2eb14d38cb657dac3b30019965e018bda894cb9e1b11bec41a2599dace729842",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-Narration.txt",
+          "url": "media/297/Engineering-Mysteries-297-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-297-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 597003,
+          "sha256": "14fd5ca49729c1c19863c7534f176348869b6507ce486c06e80214bb97520789",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-Thumbnail.jpg",
+          "url": "media/297/Engineering-Mysteries-297-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-297-YouTube.txt",
+          "role": "youtube",
+          "size": 2157,
+          "sha256": "f7595260485f2ead28cc27e4fc1a002307e949768c717fab866119bb608e50f5",
+          "episode": 297,
+          "zip_path": "297/Engineering-Mysteries-297-YouTube.txt",
+          "url": "media/297/Engineering-Mysteries-297-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-297-How-Maize-Becomes-White-Cornstarch.mp4",
+      "sha256": "db22567105617f875ade5b7b9f8be9f5888948ea41530d955b5a87a684ddce6d",
+      "bytes": 23188183,
+      "thumbnail": "media/297/Engineering-Mysteries-297-Thumbnail.jpg"
+    },
+    {
+      "number": 298,
+      "title": "How Electric Fan Blades Are Moulded",
+      "description": "Discover how injection-moulded household and ventilation fan wheels achieve complex blade shapes and consistency.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17788948,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-298-Captions.srt",
+          "role": "captions",
+          "size": 3160,
+          "sha256": "827765bad181ef24502e2eb3a5fa4fb7863403fde80da77bfc42d01d52b4fb9f",
+          "episode": 298,
+          "zip_path": "298/Engineering-Mysteries-298-Captions.srt",
+          "url": "media/298/Engineering-Mysteries-298-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-298-Credits.txt",
+          "role": "credits",
+          "size": 2866,
+          "sha256": "fd5d1dc26c30c463cb699bb3c9d58612bb432e8fa2afd21c16d53fff1a676b5d",
+          "episode": 298,
+          "zip_path": "298/Engineering-Mysteries-298-Credits.txt",
+          "url": "media/298/Engineering-Mysteries-298-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-298-How-Electric-Fan-Blades-Are-Moulded.mp4",
+          "role": "video",
+          "size": 17359902,
+          "sha256": "2c6829912fa38c2306eb72549e72c15cc9ccee53632d0c3aac230b8bd80c4c31",
+          "episode": 298,
+          "zip_path": "298/Engineering-Mysteries-298-How-Electric-Fan-Blades-Are-Moulded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-298-How-Electric-Fan-Blades-Are-Moulded.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-298-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 421281,
+          "sha256": "15db074493ea3b72ae26076964b0f64afa68808422d95172a04fdd75f918cbcb",
+          "episode": 298,
+          "zip_path": "298/Engineering-Mysteries-298-Thumbnail.jpg",
+          "url": "media/298/Engineering-Mysteries-298-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-298-YouTube.txt",
+          "role": "youtube",
+          "size": 1739,
+          "sha256": "c01a43ca25ba382edc63131e74120cb823e94ae68778529333768b86705e424e",
+          "episode": 298,
+          "zip_path": "298/Engineering-Mysteries-298-YouTube.txt",
+          "url": "media/298/Engineering-Mysteries-298-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-298-How-Electric-Fan-Blades-Are-Moulded.mp4",
+      "sha256": "2c6829912fa38c2306eb72549e72c15cc9ccee53632d0c3aac230b8bd80c4c31",
+      "bytes": 17359902,
+      "thumbnail": "media/298/Engineering-Mysteries-298-Thumbnail.jpg"
+    },
+    {
+      "number": 299,
+      "title": "How Clear Blender Jars Are Injection Moulded",
+      "description": "Clear polymer blender jars can be injection moulded to combine shape, ribs, lip and wall details. Real blender use and jar photographs, labelled related general moulding equipment and original explanatory diagrams reveal the process. The general moulding machine and tool are not presented as a blender jar factory.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13896485,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Captions.srt",
+          "role": "captions",
+          "size": 3146,
+          "sha256": "1829fa69999d8f17f74a81540a7e69055a34f2580fbaf5ac3c6c795b186a57b6",
+          "episode": 299,
+          "zip_path": "299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Captions.srt",
+          "url": "media/299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Credits.txt",
+          "role": "credits",
+          "size": 2341,
+          "sha256": "288adc4dc4717c011dd62899d838fb21e5ab3561fcced81c8d51ac5c44f7d661",
+          "episode": 299,
+          "zip_path": "299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Credits.txt",
+          "url": "media/299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 444737,
+          "sha256": "1813e0279a3a53f1676d87d8c4dd0aeceb38ab47f95835e3ea110163f926ac11",
+          "episode": 299,
+          "zip_path": "299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Thumbnail.jpg",
+          "url": "media/299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-YouTube.txt",
+          "role": "youtube",
+          "size": 2789,
+          "sha256": "2b7ce6573966c0be54ad08c3bf010d0474e44fb3a3f961fcac5f964ccb0060f3",
+          "episode": 299,
+          "zip_path": "299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-YouTube.txt",
+          "url": "media/299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded.mp4",
+          "role": "video",
+          "size": 13443472,
+          "sha256": "d374d8c7322d18067aa2bad824c2a4f36da61b3e9f47212813818001defbb393",
+          "episode": 299,
+          "zip_path": "299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded.mp4",
+      "sha256": "d374d8c7322d18067aa2bad824c2a4f36da61b3e9f47212813818001defbb393",
+      "bytes": 13443472,
+      "thumbnail": "media/299/Engineering-Mysteries-299-How-Clear-Blender-Jars-Are-Injection-Moulded-Thumbnail.jpg"
+    },
+    {
+      "number": 300,
+      "title": "How Does Barley Become Sweet Food Malt?",
+      "description": "Real barley crop, actual food-grade malt syrup in baking, authentic germinating barley and industrial germination box, labelled explanatory diagrams, actual malt loaf. Food malt only, no brewing or alcohol production instructions.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15958845,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-300-Captions.srt",
+          "role": "captions",
+          "size": 2839,
+          "sha256": "1c6552897c8ad0604de8727394d402429b6e297f084cf180651f8616bb416039",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-Captions.srt",
+          "url": "media/300/Engineering-Mysteries-300-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-300-Credits.txt",
+          "role": "credits",
+          "size": 2146,
+          "sha256": "a3625c403654495697ebfccada14413c0efcbc8d2e6ada9a3428571d714f50c6",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-Credits.txt",
+          "url": "media/300/Engineering-Mysteries-300-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-300-How-Barley-Becomes-Sweet-Food-Malt.mp4",
+          "role": "video",
+          "size": 15593956,
+          "sha256": "aee4a27e1bc685f8cf9a459b0b902bb2df132c43e34a6727b1e08d192d0fb0d8",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-How-Barley-Becomes-Sweet-Food-Malt.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-300-How-Barley-Becomes-Sweet-Food-Malt.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-300-Narration.txt",
+          "role": "narration",
+          "size": 1850,
+          "sha256": "7108124af7ff6e2dc6d3c6af0c61d8f8e15d34b0bb64e1a72d0b501fcc431634",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-Narration.txt",
+          "url": "media/300/Engineering-Mysteries-300-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-300-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 356043,
+          "sha256": "820ae2cd996da1887b6e75df76f739aaad6f74cea470ec12acbf34964d973e7b",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-Thumbnail.jpg",
+          "url": "media/300/Engineering-Mysteries-300-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-300-YouTube.txt",
+          "role": "youtube",
+          "size": 2011,
+          "sha256": "8d6094b11d8c8566e0e497a6285d7040817a15ea2260bcff1791d95315027324",
+          "episode": 300,
+          "zip_path": "300/Engineering-Mysteries-300-YouTube.txt",
+          "url": "media/300/Engineering-Mysteries-300-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-300-How-Barley-Becomes-Sweet-Food-Malt.mp4",
+      "sha256": "aee4a27e1bc685f8cf9a459b0b902bb2df132c43e34a6727b1e08d192d0fb0d8",
+      "bytes": 15593956,
+      "thumbnail": "media/300/Engineering-Mysteries-300-Thumbnail.jpg"
+    },
+    {
+      "number": 301,
+      "title": "Why Do Road Studs Shine Back at Drivers?",
+      "description": "Genuine raised markers and a modified late-evening archive photo show why prismatic retroreflection sends headlamp light back toward drivers.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 47797314,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-301-Captions.srt",
+          "role": "captions",
+          "size": 2800,
+          "sha256": "36c04a5c14d6a10b3db2d918917e675d3224e1e0eda2a97556287ba0abe766c2",
+          "episode": 301,
+          "zip_path": "301/Engineering-Mysteries-301-Captions.srt",
+          "url": "media/301/Engineering-Mysteries-301-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-301-Credits.txt",
+          "role": "credits",
+          "size": 1467,
+          "sha256": "88af90c7dbcbbc34b055bf4e38abaa6b06b4655abd2231172c42403918df487a",
+          "episode": 301,
+          "zip_path": "301/Engineering-Mysteries-301-Credits.txt",
+          "url": "media/301/Engineering-Mysteries-301-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-301-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 755449,
+          "sha256": "00dda890f7bc0675be5c470a60969d63583bc6ed4e7a939f58bce43e7f9b5582",
+          "episode": 301,
+          "zip_path": "301/Engineering-Mysteries-301-Thumbnail.jpg",
+          "url": "media/301/Engineering-Mysteries-301-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-301-Why-Road-Reflectors-Shine-Back-at-Drivers.mp4",
+          "role": "video",
+          "size": 47035853,
+          "sha256": "7827e58f4f3378c3122ab3faaddd18c943705533c734a71848ed4e04d115b53b",
+          "episode": 301,
+          "zip_path": "301/Engineering-Mysteries-301-Why-Road-Reflectors-Shine-Back-at-Drivers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-301-Why-Road-Reflectors-Shine-Back-at-Drivers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-301-YouTube.txt",
+          "role": "youtube",
+          "size": 1745,
+          "sha256": "bff300447317ed88e4b582b85fa7dceb1144168d009c3663e05e080343678cae",
+          "episode": 301,
+          "zip_path": "301/Engineering-Mysteries-301-YouTube.txt",
+          "url": "media/301/Engineering-Mysteries-301-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-301-Why-Road-Reflectors-Shine-Back-at-Drivers.mp4",
+      "sha256": "7827e58f4f3378c3122ab3faaddd18c943705533c734a71848ed4e04d115b53b",
+      "bytes": 47035853,
+      "thumbnail": "media/301/Engineering-Mysteries-301-Thumbnail.jpg"
+    },
+    {
+      "number": 302,
+      "title": "How Paper Speaker Cones Are Formed",
+      "description": "Paper speaker cones start as fibres suspended in water. Genuine photographs of an opened loudspeaker, a historical moving-coil speaker, cellulose pulp and related traditional papermaking accompany clearly labelled forming, pressing, drying and assembly diagrams. No speaker performance or source audio is included.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10263037,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Captions.srt",
+          "role": "captions",
+          "size": 3178,
+          "sha256": "f979387180423c1eea929b703e6cece84f90c9f059c5daf7baf6c939f8e23d77",
+          "episode": 302,
+          "zip_path": "302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Captions.srt",
+          "url": "media/302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Credits.txt",
+          "role": "credits",
+          "size": 2093,
+          "sha256": "ae54ac8695c69a2acf3f90f13f2ea08c4769a4fc0bd981fac6687489eb09f025",
+          "episode": 302,
+          "zip_path": "302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Credits.txt",
+          "url": "media/302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 319744,
+          "sha256": "7063f1e0b746b91abf424c3ec8e6140b370dae12e91387f197097b0576027b79",
+          "episode": 302,
+          "zip_path": "302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Thumbnail.jpg",
+          "url": "media/302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-YouTube.txt",
+          "role": "youtube",
+          "size": 2530,
+          "sha256": "cbe54254b4207f98f361f0049d6c3027e3f5092195fc5b20cbb10e3dd04199ab",
+          "episode": 302,
+          "zip_path": "302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-YouTube.txt",
+          "url": "media/302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed.mp4",
+          "role": "video",
+          "size": 9935492,
+          "sha256": "1c587a0698ec05fdb63f3e5a3f48c6723f55f0f2fcef9641c61d89379195d668",
+          "episode": 302,
+          "zip_path": "302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed.mp4",
+      "sha256": "1c587a0698ec05fdb63f3e5a3f48c6723f55f0f2fcef9641c61d89379195d668",
+      "bytes": 9935492,
+      "thumbnail": "media/302/Engineering-Mysteries-302-How-Paper-Speaker-Cones-Are-Formed-Thumbnail.jpg"
+    },
+    {
+      "number": 303,
+      "title": "How Honey Gets From the Hive Into a Jar",
+      "description": "See authentic footage of a working apiary, uncapping, centrifugal extraction and bottling. Learn why beekeepers leave enough honey for their colonies and reuse intact wax comb.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 72740523,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-303-Captions.srt",
+          "role": "captions",
+          "size": 2497,
+          "sha256": "01f70f70cd1b98bf56f53acd55b46e4e53759e36bd76583bcfe6a49edaa29b59",
+          "episode": 303,
+          "zip_path": "303/Engineering-Mysteries-303-Captions.srt",
+          "url": "media/303/Engineering-Mysteries-303-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-303-Credits.txt",
+          "role": "credits",
+          "size": 3924,
+          "sha256": "d33a64bc262157156f6a939b4323f58a24b9285aff23b6de0c4578abed7d60b8",
+          "episode": 303,
+          "zip_path": "303/Engineering-Mysteries-303-Credits.txt",
+          "url": "media/303/Engineering-Mysteries-303-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-303-How-Honey-Gets-From-Hive-to-Jar.mp4",
+          "role": "video",
+          "size": 72438317,
+          "sha256": "86990235b6ae9bc3294396227857d8e0eae433def8542d710e9a4441959a1077",
+          "episode": 303,
+          "zip_path": "303/Engineering-Mysteries-303-How-Honey-Gets-From-Hive-to-Jar.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-303-How-Honey-Gets-From-Hive-to-Jar.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-303-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 291995,
+          "sha256": "a6dc84e49437462e3a837ea0b3aecc6c0fbc00324e8cf8b7623c517a255bea33",
+          "episode": 303,
+          "zip_path": "303/Engineering-Mysteries-303-Thumbnail.jpg",
+          "url": "media/303/Engineering-Mysteries-303-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-303-YouTube.txt",
+          "role": "youtube",
+          "size": 3790,
+          "sha256": "a04d2ebbae32d69f85c3362a65603e2e66ddac1099ecd0018290f50cf8c88eb1",
+          "episode": 303,
+          "zip_path": "303/Engineering-Mysteries-303-YouTube.txt",
+          "url": "media/303/Engineering-Mysteries-303-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-303-How-Honey-Gets-From-Hive-to-Jar.mp4",
+      "sha256": "86990235b6ae9bc3294396227857d8e0eae433def8542d710e9a4441959a1077",
+      "bytes": 72438317,
+      "thumbnail": "media/303/Engineering-Mysteries-303-Thumbnail.jpg"
+    },
+    {
+      "number": 304,
+      "title": "How Thin Glass Screen Protectors Are Strengthened",
+      "description": "Some thin removable glass protectors are chemically strengthened via ion exchange. Real glass protector and installation photographs, real smartphone use, explicitly labelled damaged phone cover glass and original process diagrams reveal how manufacturers cut, strengthen, coat and laminate the glass. Other methods are possible, and no protector is unbreakable.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9323113,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Captions.srt",
+          "role": "captions",
+          "size": 3257,
+          "sha256": "a71a496fb9d534ce9b816c7eba48f652720a5ecc6b0d39c3d45e58c86e009bc8",
+          "episode": 304,
+          "zip_path": "304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Captions.srt",
+          "url": "media/304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Credits.txt",
+          "role": "credits",
+          "size": 1611,
+          "sha256": "2a8747ac0f84a34844daa5823c8c1f1612d727bd899fe34a95b2d045366613e5",
+          "episode": 304,
+          "zip_path": "304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Credits.txt",
+          "url": "media/304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 242884,
+          "sha256": "34325f9ea4eb95e10cceeb56a61318753a8d271fa16ad064d33df2daf33c9a89",
+          "episode": 304,
+          "zip_path": "304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Thumbnail.jpg",
+          "url": "media/304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-YouTube.txt",
+          "role": "youtube",
+          "size": 2111,
+          "sha256": "813cb7da753cba644922fda5f1e3efdcd3c3fbca086f6cee0884f430f5bc001f",
+          "episode": 304,
+          "zip_path": "304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-YouTube.txt",
+          "url": "media/304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened.mp4",
+          "role": "video",
+          "size": 9073250,
+          "sha256": "ed7d7e9994c14650c55a03e844ee9952a451edc8b78cbea230a35e53bce65d06",
+          "episode": 304,
+          "zip_path": "304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened.mp4",
+      "sha256": "ed7d7e9994c14650c55a03e844ee9952a451edc8b78cbea230a35e53bce65d06",
+      "bytes": 9073250,
+      "thumbnail": "media/304/Engineering-Mysteries-304-How-Thin-Glass-Screen-Protectors-Are-Strengthened-Thumbnail.jpg"
+    },
+    {
+      "number": 305,
+      "title": "How Your Phone Vibrates Without Sound",
+      "description": "A phone can transfer controlled mechanical vibration through its housing. Genuine photos of older phone vibration motors and the iPhone 6S Taptic Engine accompany original conceptual diagrams of eccentric rotating mass motors and linear resonant actuators. Phone notification footage is illustrative, not a measured vibration test.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11562128,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Captions.srt",
+          "role": "captions",
+          "size": 3198,
+          "sha256": "2faf24dbd39d226ca6bf92007b418116c816168340375918b91e5d2db05f32ce",
+          "episode": 305,
+          "zip_path": "305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Captions.srt",
+          "url": "media/305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Credits.txt",
+          "role": "credits",
+          "size": 2515,
+          "sha256": "3d361254114f2d59e6d4a0fe24c83c86758bf422aa79f8c19997976d2b0b4775",
+          "episode": 305,
+          "zip_path": "305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Credits.txt",
+          "url": "media/305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 330319,
+          "sha256": "204199bc876a358e4c282d898813c49dc7760a84ad72f3b47143b765d2a9a845",
+          "episode": 305,
+          "zip_path": "305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Thumbnail.jpg",
+          "url": "media/305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-YouTube.txt",
+          "role": "youtube",
+          "size": 2979,
+          "sha256": "2839d2beb95f722447565ed040fb3acb47d1feef44790bd4259cbd4d3f188afb",
+          "episode": 305,
+          "zip_path": "305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-YouTube.txt",
+          "url": "media/305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound.mp4",
+          "role": "video",
+          "size": 11223117,
+          "sha256": "6dd68ab7cd6bceefaa1d5122062d71b5368727e83445de59235af2e85a34df79",
+          "episode": 305,
+          "zip_path": "305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound.mp4",
+      "sha256": "6dd68ab7cd6bceefaa1d5122062d71b5368727e83445de59235af2e85a34df79",
+      "bytes": 11223117,
+      "thumbnail": "media/305/Engineering-Mysteries-305-How-Your-Phone-Vibrates-Without-Sound-Thumbnail.jpg"
+    },
+    {
+      "number": 306,
+      "title": "How Red Seaweed Becomes Agar Jelly",
+      "description": "Authentic Gelidium seaweed, seaweed drying, real harvest context, agar powder, jelly and plant culture photographs. Source-based diagrams explain industrial agar extraction and gel formation.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39867360,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-306-Captions.srt",
+          "role": "captions",
+          "size": 2711,
+          "sha256": "f46ff0511bc41a607ec784ab2154951c0ffe09e35b29daf3398cc2614899fa24",
+          "episode": 306,
+          "zip_path": "306/Engineering-Mysteries-306-Captions.srt",
+          "url": "media/306/Engineering-Mysteries-306-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-306-Credits.txt",
+          "role": "credits",
+          "size": 3789,
+          "sha256": "3e746f5b5d1be44bcf973e62c4e7365af32845f4dd55a0e0af651466bf123650",
+          "episode": 306,
+          "zip_path": "306/Engineering-Mysteries-306-Credits.txt",
+          "url": "media/306/Engineering-Mysteries-306-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-306-How-Red-Seaweed-Becomes-Agar.mp4",
+          "role": "video",
+          "size": 39290758,
+          "sha256": "25cbe7830d026a535e56e51f54be721a287a13f6764dd6e596cc0c98845a49a9",
+          "episode": 306,
+          "zip_path": "306/Engineering-Mysteries-306-How-Red-Seaweed-Becomes-Agar.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-306-How-Red-Seaweed-Becomes-Agar.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-306-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 566554,
+          "sha256": "b419f0c1067e2854d3b474ec13d1475ac519bbd698a1fb5fc7c79e4a99fe312a",
+          "episode": 306,
+          "zip_path": "306/Engineering-Mysteries-306-Thumbnail.jpg",
+          "url": "media/306/Engineering-Mysteries-306-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-306-YouTube.txt",
+          "role": "youtube",
+          "size": 3548,
+          "sha256": "adb71e95c6a18aecc322ab89403d6eeb96a5c4310069c95937efadd452468550",
+          "episode": 306,
+          "zip_path": "306/Engineering-Mysteries-306-YouTube.txt",
+          "url": "media/306/Engineering-Mysteries-306-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-306-How-Red-Seaweed-Becomes-Agar.mp4",
+      "sha256": "25cbe7830d026a535e56e51f54be721a287a13f6764dd6e596cc0c98845a49a9",
+      "bytes": 39290758,
+      "thumbnail": "media/306/Engineering-Mysteries-306-Thumbnail.jpg"
+    },
+    {
+      "number": 307,
+      "title": "How Rooftop Solar Modules Are Laminated",
+      "description": "A conventional crystalline-silicon photovoltaic module uses a bonded multilayer structure. Genuine solar factory cell assembly, lamination oven and frame fitting photographs, real installation footage and original diagrams explain the stack, heat, vacuum, encapsulation and quality checks. Other module constructions, including glass-backed modules, also exist.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11476392,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Captions.srt",
+          "role": "captions",
+          "size": 3316,
+          "sha256": "12ec026f91297cfec73d13b0b9d15e31e53e317219416c188279f5bd289fa634",
+          "episode": 307,
+          "zip_path": "307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Captions.srt",
+          "url": "media/307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Credits.txt",
+          "role": "credits",
+          "size": 2228,
+          "sha256": "0ffe54309c9dc0217a416c4abca54ef55573804b666f9e90d956e4514be59e4f",
+          "episode": 307,
+          "zip_path": "307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Credits.txt",
+          "url": "media/307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 331141,
+          "sha256": "a299086450b80e5034be99cf07369a3b4eb1c2fca6a2fcc163d51ea4a0ed526e",
+          "episode": 307,
+          "zip_path": "307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Thumbnail.jpg",
+          "url": "media/307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-YouTube.txt",
+          "role": "youtube",
+          "size": 2717,
+          "sha256": "77e72d83e0e6619b9926ace3724feb2ccda1b1abf27cf56aaaadb831f3651837",
+          "episode": 307,
+          "zip_path": "307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-YouTube.txt",
+          "url": "media/307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated.mp4",
+          "role": "video",
+          "size": 11136990,
+          "sha256": "1e5b8f36a7e0f4d18f1b3ae1ad82b61cc0095823f82af504c25900ffc53f3673",
+          "episode": 307,
+          "zip_path": "307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated.mp4",
+      "sha256": "1e5b8f36a7e0f4d18f1b3ae1ad82b61cc0095823f82af504c25900ffc53f3673",
+      "bytes": 11136990,
+      "thumbnail": "media/307/Engineering-Mysteries-307-How-Rooftop-Solar-Modules-Are-Laminated-Thumbnail.jpg"
+    },
+    {
+      "number": 308,
+      "title": "How Brown Kelp Becomes Alginate Dental Gel",
+      "description": "Real kelp forest footage, an alginate-source kelp harvest image and commercial application photos. High-level source-based diagrams explain alginate separation and calcium gel formation.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33351403,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-308-Captions.srt",
+          "role": "captions",
+          "size": 2850,
+          "sha256": "9ea21d6448d442d2a882ecc47fc5face5ac8cb89410a7989eda3a7d61820345a",
+          "episode": 308,
+          "zip_path": "308/Engineering-Mysteries-308-Captions.srt",
+          "url": "media/308/Engineering-Mysteries-308-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-308-Credits.txt",
+          "role": "credits",
+          "size": 3810,
+          "sha256": "f3f351c5b8913e3f4e0b010e5548991a41612e4102b7ff7e061d988cd7ed158b",
+          "episode": 308,
+          "zip_path": "308/Engineering-Mysteries-308-Credits.txt",
+          "url": "media/308/Engineering-Mysteries-308-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-308-How-Brown-Kelp-Becomes-Alginate.mp4",
+          "role": "video",
+          "size": 32781622,
+          "sha256": "5a36980d7c09abe1aff247a208171d9b9abf506cccb4c2321a3fea5044f69554",
+          "episode": 308,
+          "zip_path": "308/Engineering-Mysteries-308-How-Brown-Kelp-Becomes-Alginate.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-308-How-Brown-Kelp-Becomes-Alginate.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-308-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 559537,
+          "sha256": "00e783d62860ca70f8600b8502d5b2564c9c62b54a5f10d5721e4c63c5ad6c0d",
+          "episode": 308,
+          "zip_path": "308/Engineering-Mysteries-308-Thumbnail.jpg",
+          "url": "media/308/Engineering-Mysteries-308-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-308-YouTube.txt",
+          "role": "youtube",
+          "size": 3584,
+          "sha256": "96261f1cf57d767c7d2f6444df10ea0daaf0f9d5392d87ca37ccbc63abf3d46f",
+          "episode": 308,
+          "zip_path": "308/Engineering-Mysteries-308-YouTube.txt",
+          "url": "media/308/Engineering-Mysteries-308-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-308-How-Brown-Kelp-Becomes-Alginate.mp4",
+      "sha256": "5a36980d7c09abe1aff247a208171d9b9abf506cccb4c2321a3fea5044f69554",
+      "bytes": 32781622,
+      "thumbnail": "media/308/Engineering-Mysteries-308-Thumbnail.jpg"
+    },
+    {
+      "number": 309,
+      "title": "Why Noise-Cancelling Headphones Reduce Sound",
+      "description": "Noise cancelling headphones use passive isolation, microphones, processing and opposing sound pressure. Real noise cancelling headphones and a general loudspeaker cutaway accompany original labelled conceptual wave and signal diagrams. No audio demonstrations or source audio.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9975948,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Captions.srt",
+          "role": "captions",
+          "size": 3277,
+          "sha256": "7b5a381188a34f055e9ff67d1b49244b2ef37cc7187ba0568663651353e50989",
+          "episode": 309,
+          "zip_path": "309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Captions.srt",
+          "url": "media/309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Credits.txt",
+          "role": "credits",
+          "size": 1580,
+          "sha256": "a513eb6e33c3ba4f8306654a2169453999a15289c72154208e6f7823a60c5620",
+          "episode": 309,
+          "zip_path": "309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Credits.txt",
+          "url": "media/309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 281530,
+          "sha256": "7bfa96a753530b7769f9cf4794805498a01b5030885fd77debd6c392c44ae466",
+          "episode": 309,
+          "zip_path": "309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Thumbnail.jpg",
+          "url": "media/309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-YouTube.txt",
+          "role": "youtube",
+          "size": 1959,
+          "sha256": "da8efe05139ba86f56a442971dd9a954c5775792e978ce26949be45468a62df8",
+          "episode": 309,
+          "zip_path": "309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-YouTube.txt",
+          "url": "media/309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound.mp4",
+          "role": "video",
+          "size": 9687602,
+          "sha256": "ac0a8a749550a92fb4ad7c3831a008dcd8676825995572e4954dfdc6492e94e2",
+          "episode": 309,
+          "zip_path": "309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound.mp4",
+      "sha256": "ac0a8a749550a92fb4ad7c3831a008dcd8676825995572e4954dfdc6492e94e2",
+      "bytes": 9687602,
+      "thumbnail": "media/309/Engineering-Mysteries-309-Why-Noise-Cancelling-Headphones-Reduce-Sound-Thumbnail.jpg"
+    },
+    {
+      "number": 310,
+      "title": "How Road Signs Are Made With Reflective Sheeting",
+      "description": "How reflective road sign faces are manufactured from a substrate, optically engineered sheeting and lettering. Real sign-shop material and genuine roadside photos, with clearly identified optical diagrams. Not a guide to unauthorized road sign manufacture.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20864475,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-310-Captions.srt",
+          "role": "captions",
+          "size": 2950,
+          "sha256": "f10b32869054bbdbaf10d1a5d8f90bc2b2bbc9a7b721169e3e4ee2cb1d04a884",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-Captions.srt",
+          "url": "media/310/Engineering-Mysteries-310-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-310-Credits.txt",
+          "role": "credits",
+          "size": 2607,
+          "sha256": "f55829d62f14cb1d835725d2a176a9421b5cbecdd92fcb4d10a8569603273158",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-Credits.txt",
+          "url": "media/310/Engineering-Mysteries-310-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-310-How-Reflective-Road-Signs-Are-Made.mp4",
+          "role": "video",
+          "size": 20198165,
+          "sha256": "a413c6fa82a7530aa9760a4927c618106c23e206f0b6d4c2af36e4559ea2e103",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-How-Reflective-Road-Signs-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-310-How-Reflective-Road-Signs-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-310-Narration.txt",
+          "role": "narration",
+          "size": 1681,
+          "sha256": "95b7978078fb6f4e6dd55081a2c8af54915540f42d3308b14eae74395b8ee327",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-Narration.txt",
+          "url": "media/310/Engineering-Mysteries-310-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-310-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 656442,
+          "sha256": "cea0a75a9b6400f5e23c790df134de95cbc42caeeb5907e2b3af8ca48b8865ca",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-Thumbnail.jpg",
+          "url": "media/310/Engineering-Mysteries-310-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-310-YouTube.txt",
+          "role": "youtube",
+          "size": 2630,
+          "sha256": "846b34ec7f909c388e34ea693e80f1152fccaf5b1ac1c33da8e5814c62d31721",
+          "episode": 310,
+          "zip_path": "310/Engineering-Mysteries-310-YouTube.txt",
+          "url": "media/310/Engineering-Mysteries-310-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-310-How-Reflective-Road-Signs-Are-Made.mp4",
+      "sha256": "a413c6fa82a7530aa9760a4927c618106c23e206f0b6d4c2af36e4559ea2e103",
+      "bytes": 20198165,
+      "thumbnail": "media/310/Engineering-Mysteries-310-Thumbnail.jpg"
+    },
+    {
+      "number": 311,
+      "title": "How a Natural Bath Sponge Comes From a Living Animal",
+      "description": "Authentic living Spongia officinalis, real deep-sea glass sponges and reef footage as contrasts, historical sponge industry photographs and natural sponge products. Explains the skeleton and emphasizes regulated sourcing and conservation.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29519764,
+      "archive": "engineering-mysteries-archive-34",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-311-Captions.srt",
+          "role": "captions",
+          "size": 2887,
+          "sha256": "da7f48ecb1eb0af759d16e6afd1f56af7267413ca6bc3e6e2cd49d4ce2219785",
+          "episode": 311,
+          "zip_path": "311/Engineering-Mysteries-311-Captions.srt",
+          "url": "media/311/Engineering-Mysteries-311-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-311-Credits.txt",
+          "role": "credits",
+          "size": 4732,
+          "sha256": "1aa65a81b2c19e05138c261b43067d209c6815c6e353c43cede4e538710f2e35",
+          "episode": 311,
+          "zip_path": "311/Engineering-Mysteries-311-Credits.txt",
+          "url": "media/311/Engineering-Mysteries-311-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-311-How-Natural-Bath-Sponges-Come-From-Animals.mp4",
+          "role": "video",
+          "size": 28948925,
+          "sha256": "35054883b31213e2c30c969cb2fa6f4bc307af6ef0132b344ea282ff72f2b4f6",
+          "episode": 311,
+          "zip_path": "311/Engineering-Mysteries-311-How-Natural-Bath-Sponges-Come-From-Animals.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-311-How-Natural-Bath-Sponges-Come-From-Animals.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-311-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 558560,
+          "sha256": "c3557725a5c4003384e555db5acd0e165f0dc5116e12f9a185ffb7961d0203c3",
+          "episode": 311,
+          "zip_path": "311/Engineering-Mysteries-311-Thumbnail.jpg",
+          "url": "media/311/Engineering-Mysteries-311-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-311-YouTube.txt",
+          "role": "youtube",
+          "size": 4660,
+          "sha256": "12451278ca20f54f82712598824a14f781f6ff55bbb7653ed276986c32d515ae",
+          "episode": 311,
+          "zip_path": "311/Engineering-Mysteries-311-YouTube.txt",
+          "url": "media/311/Engineering-Mysteries-311-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-311-How-Natural-Bath-Sponges-Come-From-Animals.mp4",
+      "sha256": "35054883b31213e2c30c969cb2fa6f4bc307af6ef0132b344ea282ff72f2b4f6",
+      "bytes": 28948925,
+      "thumbnail": "media/311/Engineering-Mysteries-311-Thumbnail.jpg"
+    }
+  ]
+}
